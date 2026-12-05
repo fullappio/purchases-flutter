@@ -24,6 +24,7 @@ export 'paywall_presentation_configuration.dart';
 export 'paywall_result.dart';
 export 'purchase_logic.dart';
 export 'views/customer_center_view.dart';
+export 'views/onboarding_view.dart';
 export 'views/paywall_footer_view.dart';
 export 'views/paywall_view.dart';
 

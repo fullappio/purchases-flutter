@@ -8,6 +8,10 @@ import 'package:flutter/services.dart';
 import 'object_wrappers.dart';
 import 'src/explicit_automatic_device_identifier_collection_enabled.dart';
 
+export 'fullrevenue/fullrevenue_connect.dart';
+export 'fullrevenue/fullrevenue_http.dart';
+export 'fullrevenue/fullrevenue_links.dart';
+export 'fullrevenue/fullrevenue_onboardings.dart';
 export 'object_wrappers.dart';
 
 /// Used to handle async updates from [Purchases].

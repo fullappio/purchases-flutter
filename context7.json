@@ -1,0 +1,31 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "FullRevenue Flutter SDK",
+  "description": "FullRevenue's MIT fork of RevenueCat's Flutter SDK, pointed at FullRevenue, the open-source RevenueCat alternative for in-app purchases and subscriptions.",
+  "folders": [],
+  "excludeFolders": [
+    ".circleci",
+    ".github",
+    "fastlane",
+    ".fullrevenue",
+    "scripts",
+    "api_tester",
+    "e2e-tests",
+    "example",
+    "revenuecat_examples",
+    "test",
+    ".aiexclude"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "CHANGELOG.latest.md",
+    "CHANGELOG-LATEST.md"
+  ],
+  "rules": [
+    "Install as a git dependency on https://github.com/fullappio/purchases-flutter with `ref: <upstream version>-fullrevenue`. The pub.dev names purchases_flutter and purchases_ui_flutter belong to RevenueCat.",
+    "The package names stay purchases_flutter and purchases_ui_flutter, so `import 'package:purchases_flutter/purchases_flutter.dart';` keeps working.",
+    "`Purchases.configure` uses https://up.vocostar.com as the proxy URL unless `await Purchases.setProxyURL('https://fullrevenue.example.com')` was called first.",
+    "Android pulls io.fullapp.fullrevenue:purchases-hybrid-common from https://maven.fullapp.io; iOS uses RevenueCat's stock PurchasesHybridCommon pods.",
+    "Pass each app's public key from the FullRevenue dashboard to `PurchasesConfiguration`: appl_ for iOS and goog_ for Android."
+  ]
+}

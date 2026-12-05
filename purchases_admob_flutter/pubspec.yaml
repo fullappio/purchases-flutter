@@ -1,0 +1,29 @@
+name: purchases_admob_flutter
+description: "RevenueCat adapter for the google_mobile_ads plugin: automatic ad tracking and rewarded-ad reward verification."
+version: 12.1.0
+publish_to: none # FullRevenue fork: installed from git; the package name is kept so imports keep working
+homepage: https://github.com/fullappio/fullrevenue
+issue_tracker: https://github.com/fullappio/purchases-flutter/issues
+documentation: https://github.com/fullappio/fullrevenue/tree/main/docs
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+  flutter: '>=3.38.1'
+
+dependencies:
+  purchases_flutter:
+    git:
+      url: https://github.com/fullappio/purchases-flutter.git
+      ref: 12.1.0-fullrevenue
+  google_mobile_ads: ^8.0.0
+  flutter:
+    sdk: flutter
+
+dependency_overrides:
+  purchases_flutter:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0

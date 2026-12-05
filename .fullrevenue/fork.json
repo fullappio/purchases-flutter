@@ -1,0 +1,15 @@
+{
+  "note": "Fork of RevenueCat's MIT SDK, maintained by FullRevenue (https://github.com/fullappio/fullrevenue), not affiliated with RevenueCat.",
+  "pipeline": "https://github.com/fullappio/fullrevenue/tree/main/scripts/forks",
+  "rules": "scripts/forks/rules/purchases-flutter.json",
+  "rulesSha256": "7557c2c366cb0ac09848a16fb0db20e73d9883510cbb84d255c37f32762c5f19",
+  "upstream": {
+    "repo": "https://github.com/RevenueCat/purchases-flutter",
+    "mergeBase": null
+  },
+  "apiHost": "https://up.vocostar.com",
+  "signingPublicKey": "BV5ZcomVqOAyW2IczQw/M3JI7zs9tvMb5vKiY1f6uWE=",
+  "publishes": [
+    "git dependency https://github.com/fullappio/purchases-flutter (packages purchases_flutter, purchases_ui_flutter, purchases_admob_flutter; names kept so `package:purchases_flutter/...` imports work), tags <version>-fullrevenue; Android natives from https://maven.fullapp.io, iOS natives stock"
+  ]
+}
